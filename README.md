@@ -3,8 +3,9 @@
 The CIOOS metadata standard defines what a CIOOS metadata record contains and how
 each field is written in the formats CIOOS uses.
 
-> **Status: draft, before v1.** The plan and its rationale are in
-> [cioos-siooc/metadata-entry-form#616](https://github.com/cioos-siooc/metadata-entry-form/issues/616).
+> **Status: draft, before v1.** Progress is tracked in the
+> [roadmap](https://github.com/cioos-siooc/cioos-metadata-standard/issues/13); the architecture and its
+> rationale are in [#8](https://github.com/cioos-siooc/cioos-metadata-standard/issues/8).
 
 ## What this repository will contain
 
